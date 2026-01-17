@@ -1,0 +1,5 @@
+{
+  "name": "Sniper Trader Pro",
+  "description": "An AI-powered trading analysis tool that interprets uploaded chart images to provide key price points and fundamental analysis.",
+  "requestFramePermissions": []
+}
